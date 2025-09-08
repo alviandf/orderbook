@@ -11,7 +11,7 @@ data class SummaryDto(
     val chg: Int,
     val high: Int,
     @SerialName("val")
-    val valuation: Double,
+    val value: Double,
     val percent: Double,
     val low: Int,
     val avg: Double,

@@ -45,7 +45,7 @@ class StockRepositoryImpl(
                                 lot = it.lot,
                                 chg = it.chg,
                                 high = it.high,
-                                value = it.valuation,
+                                value = it.value,
                                 percent = it.percent,
                                 low = it.low,
                                 avg = it.avg,
