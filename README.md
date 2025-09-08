@@ -97,5 +97,5 @@ By default, the Android application will try to connect to the local WebSocket s
 ## Development Notes
 
 - The WebSocket server generates random data for orderbook and trade simulation.
-- The Android application uses MVVM (Model-View-ViewModel) architecture with Clean Architecture.
+- The Android application uses MVI (Model-View-Intent) architecture with Clean Architecture.
 - Communication between the Android application and Go server is done via WebSocket to get real-time data updates.
